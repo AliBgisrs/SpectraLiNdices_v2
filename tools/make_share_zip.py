@@ -10,9 +10,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "app"))
 from engine.meta import VERSION  # noqa: E402
 
-INCLUDE_DIRS = ["app", "docs"]
+INCLUDE_DIRS = ["app", "docs", "tools"]
 INCLUDE_FILES = ["PlotSpectra.bat", "PlotSpectra.command", "requirements.txt", "README.md", "QUICKSTART.md"]
-SKIP = ("__pycache__", ".pyc", "last_config.json")
+SKIP = ("__pycache__", ".pyc", "last_config.json", "models", ".pt")
 
 
 def main():
